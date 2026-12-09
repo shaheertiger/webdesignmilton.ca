@@ -10,6 +10,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.json'), 'utf8'));
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8',
   '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2',
+  '.ico': 'image/x-icon', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json; charset=utf-8',
 };
 const files = {};
 const walk = (dir) => {
@@ -19,7 +20,7 @@ const walk = (dir) => {
     if (f.startsWith('_')) continue; // _headers/_redirects are handled in the Worker below
     const rel = '/' + path.relative(PUB, p).split(path.sep).join('/');
     const ext = path.extname(f);
-    const text = /html|txt|xml|svg/.test(ext);
+    const text = /html|txt|xml|svg|webmanifest/.test(ext);
     files[rel] = { t: TYPES[ext] || 'application/octet-stream', b: text ? fs.readFileSync(p, 'utf8') : fs.readFileSync(p).toString('base64'), bin: !text };
   }
 };
