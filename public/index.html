@@ -6,11 +6,11 @@
 <title>Web Design Milton | From $499/mo | Free Quote</title>
 <meta name="description" content="Web design in Milton from $499/month: a fast, mobile site with hosting, updates and local SEO in one plan. Call 905-626-9919 for a free quote today.">
 <link rel="canonical" href="https://webdesignmilton.ca/">
-<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#16130f">
+<meta name="theme-color" content="#1a0f0b">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_CA">
 <meta property="og:site_name" content="Web Design Milton">
@@ -22,258 +22,261 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Web Design Milton: Web Design in Milton">
 <meta name="twitter:card" content="summary_large_image">
-<style>@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
-:root{--bg:#faf7f2;--fg:#16130f;--muted:#574f47;--surface:#f1ebe1;--card:#ffffff;--border:#ddd2c2;--accent:#c2410c;--accent-fg:#ffffff;--accent-text:#a8370a;--link:#a8370a;--focus:#c2410c;--hbg:#16130f;--hfg:#faf7f2;--hbtn-bg:#f97316;--hbtn-fg:#16130f;--hmuted:#d9d0c4;--hw:700;--hls:-0.03em;--r:6px;--rb:999px;--rs:6px;--input-bg:#ffffff;--input-border:#8a7f73;--fd:"Space Grotesk",Georgia,serif;--fb:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+<style>@font-face{font-family:"Inter Tight";src:url(/fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.65 var(--fb)}
-h1,h2,h3{font-family:var(--fd);line-height:1.1;margin:0 0 .55em;font-weight:var(--hw);letter-spacing:var(--hls)}
-h1{font-size:clamp(2.4rem,6vw,4.25rem)}
-h2{font-size:clamp(1.85rem,4vw,2.75rem)}
-h3{font-size:1.3rem;line-height:1.25}
-p{margin:0 0 1em}
-a{color:var(--link);text-underline-offset:.15em}
-a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-.site-head a:focus-visible,.hero a:focus-visible{outline-color:currentColor}
-.wrap{max-width:1140px;margin:0 auto;padding:0 1.25rem}
-.skip{position:absolute;left:-9999px;top:0}
-.skip:focus{left:1rem;top:1rem;background:var(--card);color:var(--fg);padding:.5rem 1rem;z-index:9}
-.site-head{background:var(--hbg);color:var(--hfg)}
-.nav{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.5rem;padding:1.1rem 0}
-.brand{font-family:var(--fd);font-weight:700;font-size:1.2rem;color:inherit;text-decoration:none;margin-right:auto}
-.nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0}
-.nav ul a{color:inherit;text-decoration:none;font-weight:600;padding:.4rem 0;display:inline-block}
-.nav ul a:hover{text-decoration:underline}
-.nav .tel{color:inherit;font-weight:700;white-space:nowrap}
-@media (max-width:760px){.nav ul{order:3;width:100%;justify-content:space-between}}
-.hero{background:var(--hbg);color:var(--hfg);padding:2.5rem 0 5rem}
-.hero .grid{display:grid;gap:2.5rem;align-items:center}
-@media (min-width:900px){.hero .grid{grid-template-columns:1.08fr .92fr}}
-.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin:0 0 1rem}
-.lede{font-size:1.2rem;max-width:36rem}
-.points{list-style:none;padding:0;margin:0 0 1.75rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;color:var(--hmuted);font-weight:600}
-.points li::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--hbtn-bg);margin-right:.55em;vertical-align:.1em}
-.ctas{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
-.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:var(--rb);background:var(--accent);color:var(--accent-fg);font-weight:700;text-decoration:none;border:2px solid var(--accent)}
-.btn:hover{filter:brightness(1.08)}
-.hero .btn{background:var(--hbtn-bg);color:var(--hbtn-fg);border-color:var(--hbtn-bg)}
-.hero .tel-link{color:inherit;font-weight:700;font-size:1.1rem}
-.art svg{width:100%;height:auto;display:block;max-width:520px;margin:0 auto}
-@keyframes float{50%{transform:translateY(-8px)}}
-.float{animation:float 6s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{animation:none}}
-main section{padding:4.5rem 0}
-.tint{background:var(--surface)}
-.intro{max-width:46rem;font-size:1.125rem;color:var(--muted)}
-.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:2rem}
-.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.6rem}
-.card p:last-child{margin-bottom:0}
-.place{color:var(--muted);font-weight:600;font-size:.95rem;margin:-.2rem 0 .8rem}
-.result{font-weight:600;border-left:4px solid var(--accent);padding-left:.8rem}
-.price-grid{display:grid;gap:2rem;margin-top:2rem;align-items:start}
-@media (min-width:860px){.price-grid{grid-template-columns:.9fr 1.1fr}}
-.price-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:2rem}
-.price-label{color:var(--muted);font-weight:600;margin:0 0 .25rem}
-.price{font-family:var(--fd);font-size:clamp(3.25rem,9vw,5rem);line-height:1;margin:0 0 1.25rem}
-.price small{font-family:var(--fb);font-size:1.15rem;font-weight:600}
-.check{list-style:none;padding:0;margin:0 0 1rem}
-.check li{position:relative;padding-left:1.9rem;margin:.55rem 0}
-.check li::before{content:"";position:absolute;left:.15rem;top:.4em;width:.85rem;height:.45rem;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
-.note{color:var(--muted)}
-.steps{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem}
-.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--fd);font-size:2.2rem;line-height:1;margin-bottom:.75rem}
-.steps p{margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1.5rem 0}
-.chips li{padding:.5rem 1.05rem;border-radius:999px;border:1px solid var(--border);background:var(--card);font-weight:600}
-.honest{font-weight:600}
-.faq>*{max-width:52rem}
-.faq h3{margin-top:2rem}
-.contact-grid{display:grid;gap:2.5rem}
-@media (min-width:900px){.contact-grid{grid-template-columns:.85fr 1.15fr}}
-.big-tel{font-family:var(--fd);font-size:clamp(1.7rem,4vw,2.4rem);font-weight:700;display:inline-block;margin:.25rem 0 1rem}
-form{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.75rem}
-.field{margin-bottom:1.1rem}
-.two{display:grid;gap:0 1rem}
-@media (min-width:620px){.two{grid-template-columns:1fr 1fr}}
-label{display:block;font-weight:600;margin-bottom:.35rem}
-input,textarea{width:100%;font:inherit;padding:.75rem .9rem;border:2px solid var(--input-border);border-radius:var(--rs);background:var(--input-bg);color:var(--fg)}
-textarea{min-height:8rem;resize:vertical}
-button.btn{font:inherit;font-weight:700;cursor:pointer}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 var(--fb);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--fd);margin:0;line-height:1.05;font-weight:700}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;z-index:99;background:#fff;color:#000;padding:8px 14px}
+.skip:focus{left:12px;top:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sec{padding:96px 0}
+.sec h2{font-size:clamp(2rem,4.2vw,3rem)}
+.lead{margin-top:14px;max-width:34rem;color:var(--muted)}
+.cards{display:grid;gap:12px;margin-top:40px}
+@media(min-width:600px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{padding:22px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);min-height:190px;display:flex;flex-direction:column}
+.card h3{font-family:var(--fb);font-size:1rem;font-weight:600;margin-bottom:auto;padding-bottom:28px}
+.card p{font-size:.9rem;color:var(--muted)}
+.work-grid{display:grid;gap:12px;margin-top:40px}
+@media(min-width:860px){.work-grid{grid-template-columns:1.25fr 1fr}}
+.wcard{border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.wvis{height:220px;position:relative;display:flex;align-items:center;justify-content:center;padding:22px}
+.bars{position:absolute;inset:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+.bars span{display:block;border-radius:8px}
+.bars .b1{height:16%}.bars .b2{height:100%}
+.bars-lab{position:absolute;left:22px;right:22px;bottom:6px;display:grid;grid-template-columns:1fr 1fr;gap:10px;font-weight:700;font-size:.9rem}
+.wvis.has-bars{padding-bottom:58px;align-items:stretch}
+.wvis.has-bars .bars{inset:22px 22px 58px}
+.wcap{position:absolute;left:22px;bottom:-12px;font-size:.75rem;opacity:.85}
+.chips-vis{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:300px}
+.chips-vis li{border:1px solid currentColor;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600}
+.wbody{padding:22px}
+.place{font-size:.8rem;color:var(--muted);margin-bottom:6px}
+.wbody h3{font-family:var(--fb);font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.wbody p{font-size:.9rem;color:var(--muted)}
+.wbody .result{color:var(--fg);font-weight:600;margin-top:10px}
+.price-grid{display:grid;gap:40px;align-items:start}
+@media(min-width:860px){.price-grid{grid-template-columns:1fr 1fr}}
+.note{margin-top:14px;font-size:.88rem;color:var(--muted);max-width:30rem}
+.price-card{border-radius:var(--r);padding:28px;background:var(--pc-bg,#fff);color:var(--pc-fg,#111)}
+.plabel{font-size:.85rem;opacity:.8}
+.price{font-family:var(--fb);font-weight:700;font-size:3.4rem;line-height:1.05;letter-spacing:-.03em;margin:2px 0 18px}
+.price small{font-size:1rem;font-weight:500;opacity:.7;letter-spacing:0}
+.check li{position:relative;padding-left:18px;margin:7px 0;font-size:.92rem}
+.check li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:currentColor}
+.price-card .btn{margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:var(--rb);background:var(--btn-bg);color:var(--btn-fg);font-weight:600;font-size:.95rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.steps{display:grid;gap:12px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.steps li{border-radius:var(--r);padding:22px;background:var(--card);border:1px solid var(--line)}
+.steps .num{display:block;font-family:var(--fd);font-size:2.2rem;line-height:1;margin-bottom:14px;color:var(--accent)}
+.steps h3{font-family:var(--fb);font-size:1rem;font-weight:700;margin-bottom:8px}
+.steps p{font-size:.9rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.88rem}
+.areas .lead+.lead{margin-top:8px}
+.faq-grid{display:grid;gap:32px}
+@media(min-width:860px){.faq-grid{grid-template-columns:1fr 1.4fr}}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;align-items:flex-start}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h3{font-family:var(--fb);font-size:1rem;font-weight:600;line-height:1.4}
+.acc summary::after{content:"+";font-size:1.3rem;line-height:1;flex:none}
+.acc details[open] summary::after{content:"\2212"}
+.acc details p{padding:0 32px 20px 0;color:var(--muted);font-size:.93rem}
+.contact-grid{display:grid;gap:40px;align-items:start}
+@media(min-width:860px){.contact-grid{grid-template-columns:1fr 1fr}}
+.contact .big-tel{display:inline-block;margin-top:24px;font-weight:700;font-size:1.15rem}
+.contact .small{margin-top:10px;font-size:.88rem;color:var(--muted)}
+form{border-radius:var(--r);padding:24px;background:var(--form-bg);border:1px solid var(--line)}
+.two{display:grid;gap:0 12px}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.field{margin-bottom:14px}
+label{display:block;font-size:.82rem;font-weight:600;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:1rem;padding:11px 12px;border-radius:var(--ri);border:1px solid var(--in-line);background:var(--in-bg);color:var(--in-fg)}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%;justify-content:center;margin-top:4px}
+.fine{margin-top:12px;font-size:.8rem;color:var(--muted)}
 .hp{display:none}
-.small{font-size:.92rem;color:var(--muted)}
-.site-foot{border-top:1px solid var(--border);padding:2.5rem 0;font-size:.97rem}
-.site-foot .wrap{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between}
-.site-foot p{margin:0}
-.page{padding:4rem 1.25rem;max-width:46rem}
+.ft{padding:36px 0;border-top:1px solid var(--line);font-size:.85rem}
+.ft-in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:flex-start}
+.ft strong{display:block;margin-bottom:4px}
+.ft .run{color:var(--muted)}
+.ft nav ul{display:flex;flex-wrap:wrap;gap:8px 22px}
+.ft a{text-decoration:underline;text-underline-offset:2px}
+.ft nav a{text-decoration:none}
+.page{padding:72px 24px;max-width:760px}
+.page h1{font-size:clamp(2.2rem,5vw,3.2rem);margin-bottom:24px}
+.page h2{font-size:1.35rem;margin:32px 0 10px}
+.page p{margin-bottom:12px;color:var(--muted)}
+.page a{text-decoration:underline}
+.mini-phone{position:relative;border-radius:34px;background:#0c0c0c;padding:9px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.mini-phone .scr{border-radius:26px;overflow:hidden;height:100%;position:relative}
+.mini-phone .isl{position:absolute;top:15px;left:50%;transform:translateX(-50%);width:34%;height:16px;border-radius:10px;background:#0c0c0c;z-index:2}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.hero h1{font-size:clamp(3rem,9vw,6.25rem);line-height:.95}
-.hero h1 span{color:#f97316}
-.eyebrow{color:#f97316}
-section h2{max-width:20ch}
-.card{border-top:4px solid var(--accent)}
-ol.steps li::before{color:var(--accent-text)}</style>
+
+:root{--bg:#160c09;--fg:#f6eee9;--muted:#bfaa9f;--card:#20140f;--line:#3a2a22;--accent:#f4843a;--focus:#ffb37a;--r:18px;--rb:999px;--ri:10px;--btn-bg:#fff;--btn-fg:#140b08;--form-bg:#1d120d;--in-bg:#fff;--in-fg:#140b08;--in-line:#fff;--pc-bg:#fff;--pc-fg:#140b08;--fd:"Inter Tight",system-ui,sans-serif;--fb:"Inter Tight",system-ui,sans-serif}
+h1,h2{letter-spacing:-.04em;font-weight:600}
+.hd{position:absolute;top:16px;left:16px;right:16px;z-index:5}
+.hd-in{display:flex;justify-content:space-between;align-items:center;padding:26px 32px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:1.15rem;text-decoration:none;color:#fff}
+.logo svg{width:24px;height:24px}
+.pill-tel{background:#fff;color:#140b08;font-weight:600;font-size:.9rem;padding:9px 16px;border-radius:12px;text-decoration:none}
+.sub .hd{position:static}.sub .hd-in{max-width:1200px;margin:0 auto}
+.hero{padding:16px}
+.panel{position:relative;overflow:hidden;border-radius:28px;height:calc(100svh - 32px);min-height:720px;max-height:980px;display:flex;flex-direction:column;padding:110px 32px 32px;color:#fff;
+background:radial-gradient(ellipse 34% 46% at 50% 66%,#f6a04a 0%,#e5702a 30%,rgba(196,78,24,.6) 58%,transparent 80%),linear-gradient(180deg,#7c2611 0%,#8f2d12 50%,#6a1f0e 100%)}
+.eyebrow{text-align:center;color:#ffd7bd;font-size:.95rem}
+.hero h1{margin-top:26px;text-align:center;font-size:clamp(3.6rem,10vw,9.6rem);line-height:.88;letter-spacing:-.06em;font-weight:600;position:relative;z-index:1}
+.hero h1 span{display:block}
+.hero h1 .l2{display:flex;justify-content:center;gap:min(17vw,250px);margin-left:-4vw}
+.phone{position:absolute;left:44%;top:36%;width:220px;height:460px;transform:translateX(-50%) rotate(-7deg);z-index:2}
+.phone .scr{background:radial-gradient(ellipse 50% 40% at 50% 62%,#f39443,#c45219 55%,#7c2611);padding:46px 16px 16px;color:#fff;display:flex;flex-direction:column}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:9px;font-weight:600}
+.ph-top b{background:#fff;color:#000;border-radius:6px;padding:3px 6px}
+.ph-eb{font-size:7px;text-align:center;margin-top:12px;color:#ffd7bd}
+.ph-h{font-size:30px;line-height:.9;letter-spacing:-.05em;font-weight:600;margin-top:10px}
+.ph-h span{display:flex;justify-content:space-between}
+.ph-bot{margin-top:auto}
+.ph-bot p{font-size:8px;margin-bottom:6px}
+.ph-pill{background:#fff;color:#000;border-radius:8px;font-size:9px;font-weight:600;padding:7px 9px;margin-top:5px;display:flex;justify-content:space-between;align-items:center}
+.ph-pill i{background:#000;color:#fff;font-style:normal;border-radius:5px;padding:3px 6px;font-size:8px}
+.h-bot{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:auto}
+.proof{max-width:300px}
+.proof .lede{font-size:.82rem;line-height:1.45;color:#ffe3d1;margin-bottom:12px}
+.proof .cap{font-size:.92rem;color:#ffd7bd;margin-bottom:10px}
+.spark{display:flex;align-items:center;gap:14px;background:#fff;color:#140b08;border-radius:12px;padding:12px 18px;font-weight:600}
+.plan-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:18px}
+.plan{display:flex;align-items:center;gap:16px}
+.sq{width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,#f6a04a,#c85319);position:relative;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.sq b{position:absolute;left:-22px;top:2px;background:#ffd23f;color:#3a1a00;font-size:.72rem;padding:3px 8px;border-radius:5px;transform:rotate(-16deg);white-space:nowrap}
+.plan p{font-weight:600}.plan small{display:block;font-weight:400;color:#ffd7bd;font-size:.85rem}
+.pp{display:flex;align-items:center;gap:20px;background:#fff;color:#140b08;border-radius:14px;padding:8px 8px 8px 18px}
+.pp strong{display:block;font-size:1.5rem;letter-spacing:-.03em;line-height:1.1}.pp small{font-size:.75rem;color:#6b5b52}
+.pp .btn{background:#140b08;color:#fff;border-radius:10px}
+@media(max-width:760px){
+.hd-in{padding:18px 16px}.logo{font-size:1rem}
+.panel{padding:96px 16px 16px;border-radius:22px;height:auto;min-height:0;max-height:none;display:block}
+.hero h1{margin-top:22px;font-size:clamp(3rem,15vw,4.2rem);text-align:left}
+.hero h1 .l1{padding-left:6%}.hero h1 .l2{justify-content:space-between;gap:0;margin-left:0}
+.phone{position:relative;left:auto;top:auto;transform:rotate(-6deg);margin:20px auto 0;width:150px;height:300px}
+.ph-h{font-size:17px;margin-top:6px}.phone .scr{padding:34px 10px 10px}.ph-top{font-size:6.5px}.ph-top b,.ph-pill,.ph-pill i{white-space:nowrap}.ph-eb{font-size:5.5px;margin-top:8px}.ph-bot p{font-size:6px}.ph-pill{font-size:7px;padding:5px 6px}.ph-pill i{font-size:6px;padding:2px 4px}
+.h-bot{flex-direction:column;align-items:stretch;margin-top:30px}
+.plan{display:none}.plan-wrap{align-items:stretch}.pp{justify-content:space-between}
+}
+.card--hl{background:linear-gradient(160deg,#ef7d33,#b9471a);border-color:transparent}
+.card--hl p{color:#fff3ea}
+.wvis{background:linear-gradient(180deg,#3b2415,#22160f)}
+.wcard-1 .b1{background:#a8692c}.wcard-1 .b2{background:#ffb04a}
+.wcard-1 .bars-lab,.wcard-1 .wcap{color:#ffb04a}
+.wcard-2 .wvis{background:#2a1c15}.chips-vis li{color:#ecdcd1;border-color:#5a443a;background:#35251d}
+.price-card{color:#140b08}.price-card .btn{background:#140b08;color:#fff}
+.steps li{background:#1d130e}
+.chips li{border-color:#4a372c;font-size:.8rem}
+.acc summary h3{font-weight:500}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://webdesignmilton.ca/#website","name":"Web Design Milton","url":"https://webdesignmilton.ca/","inLanguage":"en-CA","publisher":{"@id":"https://webdesignmilton.ca/#business"}},{"@type":"ProfessionalService","@id":"https://webdesignmilton.ca/#business","name":"Web Design Milton","url":"https://webdesignmilton.ca/","description":"Web design in Milton from $499/month: a fast, mobile site with hosting, updates and local SEO in one plan. Call 905-626-9919 for a free quote today.","telephone":"+1-905-626-9919","priceRange":"$499/month","image":"https://webdesignmilton.ca/og.jpg","areaServed":[{"@type":"City","name":"Milton","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Campbellville","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Halton Hills","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Georgetown","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Acton","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Oakville","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Burlington","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}},{"@type":"City","name":"Mississauga","containedInPlace":{"@type":"AdministrativeArea","name":"Ontario"}}],"founder":{"@type":"Person","name":"Shaheer Ali Khan","sameAs":["https://shaheeralikhan.com/"]}},{"@type":"Service","@id":"https://webdesignmilton.ca/#service-1","name":"Custom website design","description":"I design each site around what your customers need to do: call you, book a time or request a quote. No template that looks like your competitor’s. You see a working preview link before anything goes live.","provider":{"@id":"https://webdesignmilton.ca/#business"},"areaServed":{"@type":"City","name":"Milton"}},{"@type":"Service","@id":"https://webdesignmilton.ca/#service-2","name":"Fast, mobile-first builds","description":"Most people find a local business on their phone, often while they are parked outside. I build light pages that load quickly on mobile data, with tap-to-call buttons where a thumb expects them.","provider":{"@id":"https://webdesignmilton.ca/#business"},"areaServed":{"@type":"City","name":"Milton"}},{"@type":"Service","@id":"https://webdesignmilton.ca/#service-3","name":"Local SEO setup","description":"Each page gets a clear title, a description, structured data and copy that says what you do and where. That is the groundwork Google needs before it can show your site for searches in Milton and nearby towns.","provider":{"@id":"https://webdesignmilton.ca/#business"},"areaServed":{"@type":"City","name":"Milton"}},{"@type":"Service","@id":"https://webdesignmilton.ca/#service-4","name":"Hosting, updates and support","description":"Your site is hosted, backed up and kept secure as part of the plan. When your hours, prices or menu change, send me a message and I make the edit, usually within one business day.","provider":{"@id":"https://webdesignmilton.ca/#business"},"areaServed":{"@type":"City","name":"Milton"}},{"@type":"Service","@id":"https://webdesignmilton.ca/#service-5","name":"Redesigns of tired sites","description":"If your current site is slow, hard to update or looks dated on a phone, I rebuild it and carry over the pages that already bring in visits. Old links are redirected so you keep what you have earned.","provider":{"@id":"https://webdesignmilton.ca/#business"},"areaServed":{"@type":"City","name":"Milton"}},{"@type":"FAQPage","@id":"https://webdesignmilton.ca/#faq","mainEntity":[{"@type":"Question","name":"How much does a website cost in Milton?","acceptedAnswer":{"@type":"Answer","text":"My website plans start at $499 a month, which includes the design, hosting, updates and support. If you would rather pay once, I can quote a one-time build instead."}},{"@type":"Question","name":"How long does it take to build a small business website?","acceptedAnswer":{"@type":"Answer","text":"The timeline depends on the number of pages and how quickly content comes together, so I give you a date in the written plan before work starts. A small site with your text and photos ready is the fastest kind to build."}},{"@type":"Question","name":"Will my new website show up on Google?","acceptedAnswer":{"@type":"Answer","text":"Your site is built with the technical setup Google needs to find and understand it, and I submit it to Google Search Console at launch. No one can promise a position, but a fast site with clear local content gives you a fair chance."}},{"@type":"Question","name":"Do I own my domain and content?","acceptedAnswer":{"@type":"Answer","text":"Yes, your domain name and the words and photos on your site belong to you. If you ever leave, I help you move them."}},{"@type":"Question","name":"Can you redesign my existing website?","acceptedAnswer":{"@type":"Answer","text":"Yes, redesigns are a big part of my work. I keep the pages that already earn visits, redirect old addresses to the new ones and fix whatever makes the current site slow or hard to use."}},{"@type":"Question","name":"Do I need to be in Milton to work with you?","acceptedAnswer":{"@type":"Answer","text":"No, but Milton is close, so I can meet you in person if you prefer that to a video call. Plenty of the planning also happens comfortably over the phone."}}]}]}</script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-<div class="wrap nav">
-<a class="brand" href="/">Web Design Milton</a>
-<nav aria-label="Main"><ul>
-<li><a href="#services">Services</a></li>
-<li><a href="#work">Work</a></li>
-<li><a href="#pricing">Pricing</a></li>
-<li><a href="#faq">FAQ</a></li>
-</ul></nav>
-<a class="tel" href="tel:+19056269919">Call 905-626-9919</a>
-</div>
-</header>
+<header class="hd"><div class="hd-in">
+<a class="logo" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><path d="M12 2a10 10 0 0 0 0 20z" fill="#7c2611"/></svg>Web Design Milton</a>
+<a class="pill-tel" href="tel:+19056269919">905-626-9919</a>
+</div></header>
 <main id="main">
-<section class="hero" aria-labelledby="h1">
-<div class="wrap grid">
-<div>
-<p class="eyebrow">Serving Milton and nearby</p>
-<h1 id="h1">Web Design in <span>Milton</span></h1>
-<p class="lede">I’m Shaheer Ali Khan, and I design, host and look after websites for Milton businesses, from $499 a month with no big upfront bill.</p>
-<ul class="points"><li>Mobile-first and fast</li><li>Hosting and updates included</li><li>Set up to be found on Google</li></ul>
-<div class="ctas"><a class="btn" href="#contact">Get a free quote</a><a class="tel-link" href="tel:+19056269919">or call 905-626-9919</a></div>
+<section class="hero" aria-labelledby="h1"><div class="panel">
+<p class="eyebrow">Serving Milton and Halton Region</p>
+<h1 id="h1"><span class="l1">Web Design</span> <span class="l2"><span>in</span> <span>Milton</span></span></h1>
+<div class="phone mini-phone" role="img" aria-label="A phone showing the Web Design Milton homepage, with the all-in website plan from $499 a month."><div class="scr"><span class="isl"></span>
+<div class="ph-top"><span>Web Design Milton</span><b>905-626-9919</b></div><p class="ph-eb">Serving Milton and Halton Region</p>
+<p class="ph-h"><span>Web Design</span><span><span>in</span><span>Milton</span></span></p>
+<div class="ph-bot"><p>Moe’s Barbershop, Erin: Google impressions in one month</p><div class="ph-pill">7.4k to 38k a week</div><div class="ph-pill">$499/mo <i>Get a quote</i></div></div></div></div>
+<div class="h-bot">
+<div class="proof"><p class="lede">I’m Shaheer Ali Khan, and I design, host and look after websites for Milton businesses, from $499 a month with no big upfront bill.</p><p class="cap">Moe’s Barbershop, Erin: Google impressions in one month</p>
+<p class="spark"><svg width="46" height="18" viewBox="0 0 46 18" aria-hidden="true"><path d="M2 16 C12 14 16 10 22 10 S34 4 44 2" fill="none" stroke="#e8702a" stroke-width="3" stroke-linecap="round"/></svg>7.4k to 38k a week</p></div>
+<div class="plan-wrap"><div class="plan"><span class="sq"><b>Free quote</b></span><p>Website plan<small>Design, hosting, updates</small></p></div>
+<div class="pp"><p><strong>$499/mo</strong><small>All-in website plan</small></p><a class="btn" href="#contact">Get a free quote</a></div></div>
 </div>
-<div class="art"><svg viewBox="0 0 480 420" role="img" aria-labelledby="hero-art-t"><title id="hero-art-t">Illustration for Web Design Milton: a phone showing a small business website in front of the Niagara Escarpment.</title>
-<path d="M0 330 L70 250 L120 280 L190 190 L250 240 L320 160 L400 230 L480 180 V420 H0Z" fill="#2a241d"/>
-<path d="M0 360 L90 300 L170 330 L260 280 L350 320 L480 270 V420 H0Z" fill="#3a3128"/>
-<circle cx="400" cy="80" r="34" fill="#f97316"/>
-<g class="float"><rect x="150" y="40" width="190" height="360" rx="30" fill="#faf7f2"/>
-<rect x="162" y="56" width="166" height="328" rx="20" fill="#ffffff" stroke="#e4dacb"/>
-<rect x="215" y="66" width="60" height="8" rx="4" fill="#16130f"/>
-<rect x="178" y="92" width="80" height="10" rx="5" fill="#16130f"/>
-<rect x="178" y="118" width="134" height="76" rx="10" fill="#f1ebe1"/>
-<path d="M178 180 L210 150 L232 168 L262 136 L312 180 V194 H178Z" fill="#c2410c"/>
-<rect x="178" y="210" width="134" height="9" rx="4" fill="#cfc4b4"/><rect x="178" y="228" width="110" height="9" rx="4" fill="#cfc4b4"/>
-<rect x="178" y="246" width="122" height="9" rx="4" fill="#cfc4b4"/>
-<rect x="178" y="276" width="134" height="40" rx="20" fill="#c2410c"/><rect x="214" y="292" width="62" height="8" rx="4" fill="#fff"/>
-<rect x="178" y="328" width="134" height="40" rx="20" fill="none" stroke="#16130f" stroke-width="2"/><rect x="214" y="344" width="62" height="8" rx="4" fill="#16130f"/></g>
-</svg></div>
-</div>
-</section>
-
-<section id="services" aria-labelledby="services-h">
-<div class="wrap">
-<h2 id="services-h">Web design services in Milton</h2>
-<p class="intro">As a Milton web designer, I handle the full job: the design, the build, the hosting and the small changes you need after launch. These are the pieces most Milton businesses ask me for.</p>
+</div></section>
+<section id="services" class="sec services" aria-labelledby="services-h"><div class="wrap">
+<div class="sec-head"><h2 id="services-h">Web design services in Milton</h2><p class="lead">As a Milton web designer, I handle the full job: the design, the build, the hosting and the small changes you need after launch. These are the pieces most Milton businesses ask me for.</p></div>
 <div class="cards">
-<article class="card"><h3>Custom website design</h3><p>I design each site around what your customers need to do: call you, book a time or request a quote. No template that looks like your competitor’s. You see a working preview link before anything goes live.</p></article>
+<article class="card card--hl"><h3>Custom website design</h3><p>I design each site around what your customers need to do: call you, book a time or request a quote. No template that looks like your competitor’s. You see a working preview link before anything goes live.</p></article>
 <article class="card"><h3>Fast, mobile-first builds</h3><p>Most people find a local business on their phone, often while they are parked outside. I build light pages that load quickly on mobile data, with tap-to-call buttons where a thumb expects them.</p></article>
 <article class="card"><h3>Local SEO setup</h3><p>Each page gets a clear title, a description, structured data and copy that says what you do and where. That is the groundwork Google needs before it can show your site for searches in Milton and nearby towns.</p></article>
 <article class="card"><h3>Hosting, updates and support</h3><p>Your site is hosted, backed up and kept secure as part of the plan. When your hours, prices or menu change, send me a message and I make the edit, usually within one business day.</p></article>
 <article class="card"><h3>Redesigns of tired sites</h3><p>If your current site is slow, hard to update or looks dated on a phone, I rebuild it and carry over the pages that already bring in visits. Old links are redirected so you keep what you have earned.</p></article>
-</div>
-</div>
-</section>
+</div></div></section>
 
-<section id="work" class="tint" aria-labelledby="work-h">
-<div class="wrap">
-<h2 id="work-h">Recent website work</h2>
-<p class="intro">These are real projects from small Ontario towns much like Milton. I only list a number when I measured it.</p>
-<div class="cards">
-<article class="card"><h3>Moe’s Barbershop</h3><p class="place">Erin, Ontario</p><p>A booking-first site for a local barbershop, built so a customer can pick a time in a few taps instead of calling during a haircut.</p><p class="result">Weekly Google search impressions rose from about 7,400 to about 38,000 between early November and early December 2026.</p></article>
-<article class="card"><h3>Town Car Sales</h3><p class="place">Caledonia, Ontario</p><p>A site for a used-car dealer that also runs a repair shop. It brings inventory, financing, trade-in appraisal and service booking into one place, so buyers and repair customers each find their path quickly.</p></article>
-</div>
-</div>
-</section>
+<section id="work" class="sec work" aria-labelledby="work-h"><div class="wrap">
+<div class="sec-head"><h2 id="work-h">Recent website work</h2><p class="lead">These are real projects from small Ontario towns much like Milton. I only list a number when I measured it.</p></div>
+<div class="work-grid">
+<article class="wcard wcard-1"><div class="wvis has-bars" aria-hidden="true"><div class="bars"><span class="b1"></span><span class="b2"></span></div><div class="bars-lab"><span>7.4k</span><span>38k</span></div><p class="wcap">Weekly Google impressions, Nov to Dec 2026</p></div><div class="wbody"><p class="place">Erin, Ontario</p><h3>Moe’s Barbershop</h3><p>A booking-first site for a local barbershop, built so a customer can pick a time in a few taps instead of calling during a haircut.</p><p class="result">Weekly Google search impressions rose from about 7,400 to about 38,000 between early November and early December 2026.</p></div></article>
+<article class="wcard wcard-2"><div class="wvis" aria-hidden="true"><ul class="chips-vis"><li>Inventory</li><li>Financing</li><li>Trade-in appraisal</li><li>Service booking</li></ul></div><div class="wbody"><p class="place">Caledonia, Ontario</p><h3>Town Car Sales</h3><p>A site for a used-car dealer that also runs a repair shop. It brings inventory, financing, trade-in appraisal and service booking into one place, so buyers and repair customers each find their path quickly.</p></div></article>
+</div></div></section>
 
-<section id="pricing" aria-labelledby="pricing-h">
-<div class="wrap">
-<h2 id="pricing-h">Web design pricing in Milton</h2>
-<p class="intro">Plans start at $499 a month, and that one price covers design, hosting, updates and support. If you are wondering about website cost in Milton, that monthly figure is the whole answer for most small businesses.</p>
-<div class="price-grid">
-<div class="price-card">
-<p class="price-label">Website plan, from</p>
-<p class="price">$499<small>/month</small></p>
-<a class="btn" href="#contact">Get a free quote</a>
-</div>
-<div>
-<h3>What’s included</h3>
+<section id="pricing" class="sec pricing" aria-labelledby="pricing-h"><div class="wrap price-grid">
+<div><h2 id="pricing-h">Web design pricing in Milton</h2><p class="lead">Plans start at $499 a month, and that one price covers design, hosting, updates and support. If you are wondering about website cost in Milton, that monthly figure is the whole answer for most small businesses.</p><p class="note">Prefer to pay once and own it outright? I quote a one-time build on request, based on the number of pages and features.</p></div>
+<div class="price-card"><p class="plabel">Website plan, from</p><p class="price">$499<small>/month</small></p>
 <ul class="check"><li>A custom design for your business</li><li>Hosting, SSL and backups</li><li>Content edits when you need them</li><li>Local SEO setup on every page</li><li>A quote form and tap-to-call buttons</li><li>Support by phone or email</li></ul>
-<p class="note">Prefer to pay once and own it outright? I quote a one-time build on request, based on the number of pages and features.</p>
-</div>
-</div>
-</div>
-</section>
+<a class="btn" href="#contact">Get a free quote</a></div>
+</div></section>
 
-<section id="process" class="tint" aria-labelledby="process-h">
-<div class="wrap">
-<h2 id="process-h">How a Milton website project works</h2>
+<section id="process" class="sec process" aria-labelledby="process-h"><div class="wrap">
+<div class="sec-head"><h2 id="process-h">How a Milton website project works</h2></div>
 <ol class="steps">
-<li><h3>A short call</h3><p>We talk for about 20 minutes about your business, your customers and what the site has to do. Being based in Mississauga, I can also come to you.</p></li>
-<li><h3>A plan and a quote</h3><p>You get a written outline of the pages, the features and the price, so there are no surprises later.</p></li>
-<li><h3>Design and preview</h3><p>I build the site and send a private preview link. You click through it on your own phone and tell me what to change.</p></li>
-<li><h3>Launch and look after it</h3><p>Once you approve it, the site goes live on your domain. After that I keep it updated and running while you get on with your work.</p></li>
-</ol>
-</div>
-</section>
+<li><span class="num">1</span><h3>A short call</h3><p>We talk for about 20 minutes about your business, your customers and what the site has to do. Being based in Mississauga, I can also come to you.</p></li>
+<li><span class="num">2</span><h3>A plan and a quote</h3><p>You get a written outline of the pages, the features and the price, so there are no surprises later.</p></li>
+<li><span class="num">3</span><h3>Design and preview</h3><p>I build the site and send a private preview link. You click through it on your own phone and tell me what to change.</p></li>
+<li><span class="num">4</span><h3>Launch and look after it</h3><p>Once you approve it, the site goes live on your domain. After that I keep it updated and running while you get on with your work.</p></li>
+</ol></div></section>
 
-<section id="areas" aria-labelledby="areas-h">
-<div class="wrap">
-<h2 id="areas-h">Areas served around Milton</h2>
-<p class="intro">Besides Milton itself, I build sites for businesses in these nearby towns.</p>
-<ul class="chips"><li>Campbellville</li><li>Halton Hills</li><li>Georgetown</li><li>Acton</li><li>Oakville</li><li>Burlington</li><li>Mississauga</li></ul>
-<p class="honest">Based in Mississauga, about 25 minutes away, so I can meet in person.</p>
-</div>
-</section>
+<section id="areas" class="sec areas" aria-labelledby="areas-h"><div class="wrap">
+<div class="sec-head"><h2 id="areas-h">Areas served around Milton</h2><p class="lead">Besides Milton itself, I build sites for businesses in these nearby towns.</p><p class="lead honest">Based in Mississauga, about 25 minutes away, so I can meet in person.</p></div>
+<ul class="chips"><li>Milton</li><li>Campbellville</li><li>Halton Hills</li><li>Georgetown</li><li>Acton</li><li>Oakville</li><li>Burlington</li><li>Mississauga</li></ul>
+</div></section>
 
-<section id="faq" class="tint" aria-labelledby="faq-h">
-<div class="wrap faq">
-<h2 id="faq-h">Web design Milton questions</h2>
-<h3>How much does a website cost in Milton?</h3>
-<p>My website plans start at $499 a month, which includes the design, hosting, updates and support. If you would rather pay once, I can quote a one-time build instead.</p>
-<h3>How long does it take to build a small business website?</h3>
-<p>The timeline depends on the number of pages and how quickly content comes together, so I give you a date in the written plan before work starts. A small site with your text and photos ready is the fastest kind to build.</p>
-<h3>Will my new website show up on Google?</h3>
-<p>Your site is built with the technical setup Google needs to find and understand it, and I submit it to Google Search Console at launch. No one can promise a position, but a fast site with clear local content gives you a fair chance.</p>
-<h3>Do I own my domain and content?</h3>
-<p>Yes, your domain name and the words and photos on your site belong to you. If you ever leave, I help you move them.</p>
-<h3>Can you redesign my existing website?</h3>
-<p>Yes, redesigns are a big part of my work. I keep the pages that already earn visits, redirect old addresses to the new ones and fix whatever makes the current site slow or hard to use.</p>
-<h3>Do I need to be in Milton to work with you?</h3>
-<p>No, but Milton is close, so I can meet you in person if you prefer that to a video call. Plenty of the planning also happens comfortably over the phone.</p>
-</div>
-</section>
+<section id="faq" class="sec faq" aria-labelledby="faq-h"><div class="wrap faq-grid">
+<div><h2 id="faq-h">Web design Milton questions</h2></div>
+<div class="acc">
+<details open><summary><h3>How much does a website cost in Milton?</h3></summary><p>My website plans start at $499 a month, which includes the design, hosting, updates and support. If you would rather pay once, I can quote a one-time build instead.</p></details>
+<details><summary><h3>How long does it take to build a small business website?</h3></summary><p>The timeline depends on the number of pages and how quickly content comes together, so I give you a date in the written plan before work starts. A small site with your text and photos ready is the fastest kind to build.</p></details>
+<details><summary><h3>Will my new website show up on Google?</h3></summary><p>Your site is built with the technical setup Google needs to find and understand it, and I submit it to Google Search Console at launch. No one can promise a position, but a fast site with clear local content gives you a fair chance.</p></details>
+<details><summary><h3>Do I own my domain and content?</h3></summary><p>Yes, your domain name and the words and photos on your site belong to you. If you ever leave, I help you move them.</p></details>
+<details><summary><h3>Can you redesign my existing website?</h3></summary><p>Yes, redesigns are a big part of my work. I keep the pages that already earn visits, redirect old addresses to the new ones and fix whatever makes the current site slow or hard to use.</p></details>
+<details><summary><h3>Do I need to be in Milton to work with you?</h3></summary><p>No, but Milton is close, so I can meet you in person if you prefer that to a video call. Plenty of the planning also happens comfortably over the phone.</p></details>
+</div></div></section>
 
-<section id="contact" aria-labelledby="contact-h">
-<div class="wrap contact-grid">
-<div>
-<h2 id="contact-h">Get a free website quote</h2>
-<p>Tell me a little about your business and I will reply with ideas for your website design in Milton and a price. If you would rather talk, call me directly.</p>
-<a class="big-tel" href="tel:+19056269919">905-626-9919</a>
-<p class="small">Based in Mississauga, about 25 minutes away, so I can meet in person.</p>
-</div>
+<section id="contact" class="sec contact" aria-labelledby="contact-h"><div class="wrap contact-grid">
+<div><h2 id="contact-h">Get a free website quote</h2><p class="lead">Tell me a little about your business and I will reply with ideas for your website design in Milton and a price. If you would rather talk, call me directly.</p><a class="big-tel" href="tel:+19056269919">905-626-9919</a><p class="small">Based in Mississauga, about 25 minutes away, so I can meet in person.</p></div>
 <form action="https://formsubmit.co/YOUR_EMAIL" method="POST">
 <input type="hidden" name="_subject" value="Quote request from webdesignmilton.ca">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://webdesignmilton.ca/thanks">
 <div class="hp"><label for="f-honey">Leave this field empty</label><input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
 <div class="two">
-<div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
 <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
 </div>
-<div class="two">
 <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-<div class="field"><label for="f-business">Business name and website</label><input id="f-business" name="business" type="text" autocomplete="organization"></div>
-</div>
-<div class="field"><label for="f-message">What do you need?</label><textarea id="f-message" name="message" rows="5"></textarea></div>
+<div class="field"><label for="f-business">Business name and website, if you have one</label><input id="f-business" name="business" type="text" autocomplete="organization"></div>
+<div class="field"><label for="f-message">What do you need?</label><textarea id="f-message" name="message"></textarea></div>
 <button class="btn" type="submit">Send my quote request</button>
-<p class="small">Your details go only to Shaheer and are used to reply to you. See the <a href="/privacy">privacy policy</a>.</p>
+<p class="fine">Your details go only to Shaheer and are used to reply to you. See the <a href="/privacy">privacy policy</a>.</p>
 </form>
-</div>
-</section>
+</div></section>
 </main>
-<footer class="site-foot">
-<div class="wrap">
-<p><strong>Web Design Milton</strong>. Web Design Milton builds and hosts websites for small businesses in Milton, Ontario.</p>
-<p>Run by <a href="https://shaheeralikhan.com/">Shaheer Ali Khan</a> · <a href="tel:+19056269919">905-626-9919</a> · <a href="/privacy">Privacy policy</a> · © 2026</p>
-</div>
-</footer>
+<footer class="ft"><div class="wrap ft-in">
+<div><strong>Web Design Milton</strong><p class="run">Run by <a href="https://shaheeralikhan.com/">Shaheer Ali Khan</a>, Mississauga, Ontario. © 2026</p></div>
+<nav aria-label="Footer"><ul><li><a href="/#services">Services</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#work">Work</a></li><li><a href="/#faq">FAQ</a></li><li><a href="tel:+19056269919">905-626-9919</a></li><li><a href="/privacy">Privacy</a></li></ul></nav>
+</div></footer>
 </body>
 </html>
