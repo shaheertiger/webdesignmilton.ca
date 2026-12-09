@@ -1,13 +1,10 @@
 {
-  // Static site served by Workers Static Assets. No Worker script needed.
+  // The site's files in public/ are bundled into one Worker script by build-worker.mjs.
+  // The Worker also does the www/http -> https://webdesignmilton.ca 301 in one hop.
   "name": "webdesignmilton-ca",
+  "main": "dist/worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./public",
-    "not_found_handling": "404-page",
-    "html_handling": "drop-trailing-slash"
-  },
-  // Serve only on the custom domain, so no workers.dev copy competes in Google.
+  "build": { "command": "node build-worker.mjs" },
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
