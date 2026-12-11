@@ -349,7 +349,7 @@ background:radial-gradient(ellipse 34% 46% at 50% 66%,#f6a04a 0%,#e5702a 30%,rgb
 <button class="btn" type="submit">Send my quote request</button>
 <p class="fine" id="qf-status" role="status" aria-live="polite">Your details go only to Shaheer and are used to reply to you. See the <a href="/privacy">privacy policy</a>.</p>
 </form>
-<script>(function(){var f=document.getElementById('qf');if(!f||!window.fetch)return;var warm=0;function pre(){if(warm)return;warm=1;var l=document.createElement('link');l.rel='preconnect';l.href='https://formsubmit.co';l.crossOrigin='';document.head.appendChild(l);}f.addEventListener('focusin',pre);f.addEventListener('pointerenter',pre);f.addEventListener('submit',function(e){if(f.dataset.native)return;e.preventDefault();var b=f.querySelector('button[type=submit]'),st=document.getElementById('qf-status');b.disabled=true;b.textContent='Sending…';var ctl=window.AbortController?new AbortController():null,t=setTimeout(function(){ctl&&ctl.abort();},12000);fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},signal:ctl?ctl.signal:undefined}).then(function(r){return r.json();}).then(function(j){clearTimeout(t);if(j&&(j.success===true||j.success==='true')){location.href='/thanks';}else{throw 0;}}).catch(function(){clearTimeout(t);f.dataset.native='1';st.textContent='Sending…';HTMLFormElement.prototype.submit.call(f);});});})();</script>
+<script>(function(){var f=document.getElementById('qf');if(!f)return;f.addEventListener('submit',function(){var b=f.querySelector('button[type=submit]');setTimeout(function(){b.disabled=true;b.textContent='Sending…';},0);});})();</script>
 </div></section>
 </main>
 <footer class="ft"><div class="wrap ft-in">
