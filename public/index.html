@@ -349,7 +349,7 @@ background:radial-gradient(ellipse 34% 46% at 50% 66%,#f6a04a 0%,#e5702a 30%,rgb
 <button class="btn" type="submit">Send my quote request</button>
 <p class="fine" id="qf-status" role="status" aria-live="polite">Your details go only to Shaheer and are used to reply to you. See the <a href="/privacy">privacy policy</a>.</p>
 </form>
-<script>(function(){var f=document.getElementById('qf');if(!f)return;f.addEventListener('submit',function(){var b=f.querySelector('button[type=submit]');setTimeout(function(){b.disabled=true;b.textContent='Sending…';},0);});})();</script>
+<script>(function(){var f=document.getElementById('qf');if(!f||!window.fetch)return;f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]'),st=document.getElementById('qf-status'),bt=b.textContent;var fd=new FormData(f);if(fd.get('_honey')){location.href='/thanks';return;}var o={'Website':'webdesignmilton.ca'};fd.forEach(function(v,k){if(k!=='_honey'&&k!=='_next')o[k]=v;});o._captcha='false';b.disabled=true;b.textContent='Sending…';fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)}).then(function(r){if(r.ok){location.href='/thanks';}else{throw new Error('Failed to submit');}}).catch(function(){b.disabled=false;b.textContent=bt;st.innerHTML='Sorry, that did not send. Please try again, or call or WhatsApp <a href="tel:+19056269919">905-626-9919</a>.';});});})();</script>
 </div></section>
 </main>
 <footer class="ft"><div class="wrap ft-in">
